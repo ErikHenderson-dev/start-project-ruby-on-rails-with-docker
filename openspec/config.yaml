@@ -1,0 +1,22 @@
+schema: spec-driven
+
+context: |
+  ## domain
+  app-name e uma API para ...
+
+  ## technology stack
+  - Ruby 3.4.9
+  - Rails 8.1.3
+  - PostgreSQL
+  - ActiveRecord + migrations + schema.rb
+  - Devise para autenticacao
+  - ActiveModelSerializers para respostas da API
+  - Ransack para filtros/listagens
+  - Solid Queue / Solid Cache para infraestrutura de jobs/cache
+  - Rubocop para linting
+  - RSpec + FactoryBot + Faker + Shoulda Matchers + SimpleCov + vcr para testes de integracao
+  - Rswag (api/ui) para documentacao de contrato
+  - Github actions para CI/CD
+  - Github secrets para armazenar credenciais sensiveis
+  - K6 para testes de desempenho.
+  - Docker e docker-compose para ambiente containerizado.
